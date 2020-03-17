@@ -1,3 +1,7 @@
+# v1.1.1.0
+- Reformatted xpath and updates to use vanilla animal bodies
+- RimWorld 1.1 compatible
+
 # v1.0.8
 - Deer are now pack animals
 - EagleCall cleaned up textures, whitespace, increase Alpaca milk interval to 5 days.
